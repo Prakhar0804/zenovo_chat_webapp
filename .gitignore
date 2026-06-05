@@ -1,0 +1,25 @@
+﻿# Interview Prep Notes (Local Only)
+INTERVIEW_NOTES.md
+INTERVIEW_QUICK_REFERENCE.md
+INTERVIEW_STUDY_GUIDE.md
+FRONTEND_INTERN_NOTES.md
+COMPONENT_DEEP_DIVE.md
+ARCHITECTURE_DIAGRAMS.md
+
+# Dependencies
+node_modules/
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
